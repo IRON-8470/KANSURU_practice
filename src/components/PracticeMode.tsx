@@ -326,7 +326,7 @@ export const PracticeMode: React.FC<PracticeModeProps> = ({
         {currentQ && (
           <article
             key={currentQ.id}
-            className={`bg-white border rounded-2xl p-4 sm:p-7 flex flex-col gap-3.5 transition-colors shadow-2xs animate-card-enter ${
+            className={`border rounded-2xl p-4 sm:p-7 flex flex-col gap-3.5 transition-colors shadow-2xs animate-card-enter ${
               answerState
                 ? answerState.isCorrect
                   ? 'bg-emerald-50/50 border-emerald-500'
