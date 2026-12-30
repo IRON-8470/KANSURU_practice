@@ -329,9 +329,9 @@ export const PracticeMode: React.FC<PracticeModeProps> = ({
             className={`bg-white border rounded-2xl p-4 sm:p-7 flex flex-col gap-3.5 transition-colors shadow-2xs animate-card-enter ${
               answerState
                 ? answerState.isCorrect
-                  ? 'border-emerald-400'
-                  : 'border-rose-400'
-                : 'border-slate-200'
+                  ? 'bg-emerald-50/50 border-emerald-500'
+                  : 'bg-rose-50/50 border-rose-500'
+                : 'bg-white border-slate-200'
             }`}
           >
             <div className="space-y-2">
@@ -355,7 +355,15 @@ export const PracticeMode: React.FC<PracticeModeProps> = ({
               </div>
 
               {/* Prominent Topic */}
-              <div className="rounded-xl bg-slate-100/90 px-3.5 py-2">
+              <div
+                className={`rounded-xl px-3.5 py-2 ${
+                  answerState
+                    ? answerState.isCorrect
+                      ? 'bg-emerald-100/80'
+                      : 'bg-rose-100/80'
+                    : 'bg-slate-100/90'
+                }`}
+              >
                 <div className="text-[14px] sm:text-[16px] font-bold text-slate-900 leading-snug">
                   {currentQ.topic}
                 </div>
